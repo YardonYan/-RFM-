@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>RFM 会员价值分析报告</title>
+    <style>
+        body { font-family: 'Microsoft YaHei', sans-serif; padding: 20px; background-color: #f4f4f9; }
+        .container { max-width: 1000px; margin: 0 auto; background: white; padding: 30px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        h1 { color: #2c3e50; text-align: center; }
+        .summary { display: flex; justify-content: space-around; margin-bottom: 30px; background: #ecf0f1; padding: 20px; border-radius: 8px; }
+        .stat-box { text-align: center; }
+        .stat-num { font-size: 24px; font-weight: bold; color: #e74c3c; }
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+        th, td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+        th { background-color: #34495e; color: white; }
+        tr:nth-child(even) { background-color: #f2f2f2; }
+        .img-container { text-align: center; margin: 20px 0; }
+        img { max-width: 100%; height: auto; }
+        .strategy-tip { background: #fff3cd; border-left: 5px solid #ffc107; padding: 15px; margin-top: 20px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>📊 RFM 会员价值深度分析报告</h1>
+        <p style="text-align: center; color: #7f8c8d;">生成时间：2026-03-12 16:48</p>
+
+        <div class="summary">
+            <div class="stat-box"><div>总用户数</div><div class="stat-num">6</div></div>
+            <div class="stat-box"><div>重要客户数</div><div class="stat-num">3</div></div>
+            <div class="stat-box"><div>人数最多群体</div><div class="stat-num">新客户/潜力客户</div></div>
+        </div>
+
+        <div class="img-container">
+            <img src="rfm_analysis.png" alt="RFM Analysis Charts">
+        </div>
+
+        <h2>🎯 重点人群营销策略预览 (前 10 条)</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>用户 ID</th>
+                    <th>客户类型</th>
+                    <th>R/F/M 得分</th>
+                    <th>建议策略</th>
+                </tr>
+            </thead>
+            <tbody>
+                
+    <tr>
+        <td>5</td>
+        <td><strong>重要价值客户</strong></td>
+        <td>R:5 F:3 M:5</td>
+        <td>维持 VIP 待遇，提供专属客服，推荐新品，防止流失。</td>
+    </tr>
+    
+    <tr>
+        <td>4</td>
+        <td><strong>重要发展客户</strong></td>
+        <td>R:3 F:2 M:4</td>
+        <td>新的大额客户。引导办理会员，增加复购频次，建立信任。</td>
+    </tr>
+    
+    <tr>
+        <td>2</td>
+        <td><strong>重要挽留客户</strong></td>
+        <td>R:1 F:5 M:3</td>
+        <td>高危流失！老土豪很久没来了。立即发送大额召回券，电话回访。</td>
+    </tr>
+    
+    <tr>
+        <td>3</td>
+        <td><strong>低价值客户</strong></td>
+        <td>R:2 F:1 M:2</td>
+        <td>非目标群体。减少营销投入，仅在大型活动时群发通知。</td>
+    </tr>
+    
+    <tr>
+        <td>6</td>
+        <td><strong>一般价值客户</strong></td>
+        <td>R:4 F:4 M:1</td>
+        <td>高频低价（可能是羊毛党）。尝试交叉销售高毛利产品，提升客单价。</td>
+    </tr>
+    
+    <tr>
+        <td>1</td>
+        <td><strong>新客户/潜力客户</strong></td>
+        <td>R:5 F:1 M:1</td>
+        <td>刚买了一次便宜货。通过新人礼包引导第二次购买。</td>
+    </tr>
+    
+            </tbody>
+        </table>
+
+        <div class="strategy-tip">
+            <strong>💡 分析师建议：</strong> 请重点关注“重要挽留客户”，这部分用户历史贡献大但近期流失风险高，建议优先安排专人回访。
+        </div>
+    </div>
+</body>
+</html>
